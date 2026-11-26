@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muhammad Umar — Games Designer & Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Muhammad Umar</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <p class="hero-eyebrow">Games Designer & Developer</p>
+  <h1>Crafting worlds<br>through <em>code</em><br>&amp; design.</h1>
+  <p class="hero-bio">BSc Computer Games Design graduate with hands-on experience building immersive experiences — from virtual reality environments and AI systems to precision 3D modelling and engine-level graphics programming.</p>
+  <a href="#projects" class="hero-cta">View my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+</div>
+
+<hr class="section-divider" />
+
+<section id="about">
+  <p class="section-label">About</p>
+  <div class="about-grid">
+    <div class="about-text">
+      <h2>Designer.<br>Developer.<br>Builder.</h2>
+      <p>I'm Muhammad Umar, a Computer Games Design graduate with a passion for the intersection of art and engineering. My academic journey spanned the full spectrum of games development — from low-level graphics programming to creative 3D asset pipelines.</p>
+      <p>I thrive in environments that demand both technical precision and creative problem-solving. Whether optimising rendering pipelines in Unreal Engine or sculpting a photorealistic 3D model, I bring the same attention to detail to every challenge.</p>
+      <p>Beyond games, I enjoy building for the web — hand-coding sites and exploring how digital experiences feel across different mediums.</p>
+      <button class="btn-cv" onclick="openCV()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        View My CV
+      </button>
+    </div>
+    <div>
+      <div class="skills-grid">
+        <div class="skill-group"><h4>Engines</h4><div class="skill-tags"><span class="tag">Unreal Engine</span><span class="tag">Unity</span></div></div>
+        <div class="skill-group"><h4>Languages</h4><div class="skill-tags"><span class="tag">C++</span><span class="tag">C#</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+        <div class="skill-group"><h4>Disciplines</h4><div class="skill-tags"><span class="tag">3D Modelling</span><span class="tag">VR Development</span><span class="tag">Graphics APIs</span><span class="tag">AI Systems</span><span class="tag">Web Dev</span></div></div>
+        <div class="skill-group"><h4>Education</h4><div class="skill-tags"><span class="tag">BSc Games Design</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" />
+
+<section id="projects">
+  <p class="section-label">Projects</p>
+  <div class="projects-list">
+
+    <div class="project-card">
+      <div class="project-media" id="media-01">
+        <div class="media-tabs">
+          <button class="media-tab active" onclick="switchTab('01','image')">Image</button>
+          <button class="media-tab" onclick="switchTab('01','video')">Video</button>
+        </div>
+        <div class="media-slot" id="img-slot-01">
+          <div class="media-placeholder" id="img-ph-01">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>No image yet</span>
+            <label class="upload-btn">+ Add Image<input type="file" accept="image/*" style="display:none" onchange="handleImage(event,'01')"></label>
+          </div>
+          <img id="img-preview-01" style="display:none;width:100%;height:100%;object-fit:cover;" />
+        </div>
+        <div class="media-slot hidden" id="vid-slot-01">
+          <div class="media-placeholder" id="vid-ph-01">
+            <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            <span>No video yet</span>
+            <label class="upload-btn">+ Add Video<input type="file" accept="video/*" style="display:none" onchange="handleVideo(event,'01')"></label>
+          </div>
+          <video id="vid-preview-01" style="display:none;width:100%;height:100%;object-fit:cover;" controls></video>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-meta"><span class="project-number">01</span></div>
+        <div class="project-content"><h3>Virtual Reality Experience</h3><p>Developed an immersive VR application, handling the full programming pipeline — from player interaction systems and physics to spatial audio and performance optimisation for real-time rendering in a headset environment.</p></div>
+        <div class="project-tags"><span class="tag">C#</span><span class="tag">VR</span><span class="tag">Unity</span></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-media" id="media-02">
+        <div class="media-tabs">
+          <button class="media-tab active" onclick="switchTab('02','image')">Image</button>
+          <button class="media-tab" onclick="switchTab('02','video')">Video</button>
+        </div>
+        <div class="media-slot" id="img-slot-02">
+          <div class="media-placeholder" id="img-ph-02">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>No image yet</span>
+            <label class="upload-btn">+ Add Image<input type="file" accept="image/*" style="display:none" onchange="handleImage(event,'02')"></label>
+          </div>
+          <img id="img-preview-02" style="display:none;width:100%;height:100%;object-fit:cover;" />
+        </div>
+        <div class="media-slot hidden" id="vid-slot-02">
+          <div class="media-placeholder" id="vid-ph-02">
+            <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            <span>No video yet</span>
+            <label class="upload-btn">+ Add Video<input type="file" accept="video/*" style="display:none" onchange="handleVideo(event,'02')"></label>
+          </div>
+          <video id="vid-preview-02" style="display:none;width:100%;height:100%;object-fit:cover;" controls></video>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-meta"><span class="project-number">02</span></div>
+        <div class="project-content"><h3>Formula 1 Car — 3D Model</h3><p>Produced a detailed, high-fidelity 3D model of a Formula 1 car, focusing on accurate proportions, surface topology, and NURBS-based geometry. Demonstrated technical modelling discipline alongside an eye for real-world automotive design.</p></div>
+        <div class="project-tags"><span class="tag">3D Modelling</span><span class="tag">NURBS</span></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-media" id="media-03">
+        <div class="media-tabs">
+          <button class="media-tab active" onclick="switchTab('03','image')">Image</button>
+          <button class="media-tab" onclick="switchTab('03','video')">Video</button>
+        </div>
+        <div class="media-slot" id="img-slot-03">
+          <div class="media-placeholder" id="img-ph-03">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>No image yet</span>
+            <label class="upload-btn">+ Add Image<input type="file" accept="image/*" style="display:none" onchange="handleImage(event,'03')"></label>
+          </div>
+          <img id="img-preview-03" style="display:none;width:100%;height:100%;object-fit:cover;" />
+        </div>
+        <div class="media-slot hidden" id="vid-slot-03">
+          <div class="media-placeholder" id="vid-ph-03">
+            <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            <span>No video yet</span>
+            <label class="upload-btn">+ Add Video<input type="file" accept="video/*" style="display:none" onchange="handleVideo(event,'03')"></label>
+          </div>
+          <video id="vid-preview-03" style="display:none;width:100%;height:100%;object-fit:cover;" controls></video>
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-meta"><span class="project-number">03</span></div>
+        <div class="project-content"><h3>Unreal Engine AI Demo</h3><p>Built a technical demo leveraging Unreal Engine's Graphics API to showcase AI components in action — including behaviour trees, navigation meshes, and perception systems — demonstrating how intelligent NPCs perceive and respond to dynamic in-world events.</p></div>
+        <div class="project-tags"><span class="tag">C++</span><span class="tag">Unreal Engine</span><span class="tag">Graphics API</span><span class="tag">AI</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="text-align:center; margin-top:3rem;">
+    <a href="projects.html" class="btn-more">More Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+  </div>
+</section>
+
+<hr class="section-divider" />
+
+<section id="contact">
+  <p class="section-label">Contact</p>
+  <div class="contact-inner">
+    <div class="contact-text">
+      <h2>Let's build<br>something<br>together.</h2>
+      <p>I'm open to opportunities in games development, interactive media, and creative technology. Whether you have a role, project, or just want to chat — feel free to reach out.</p>
+    </div>
+    <div class="contact-links">
+      <a href="mailto:muhammadumer091@gmail.com" class="contact-link">
+        <div class="contact-link-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="contact-link-info"><div class="contact-link-label">Email</div><div class="contact-link-value">muhammadumer091@gmail.com</div></div>
+      </a>
+      <a href="https://www.linkedin.com/in/muhammad-umar-634442169/" target="_blank" class="contact-link">
+        <div class="contact-link-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+        <div class="contact-link-info"><div class="contact-link-label">LinkedIn</div><div class="contact-link-value">Muhammad Umar</div></div>
+      </a>
+      <a href="https://github.com/MUmar1999" target="_blank" class="contact-link">
+        <div class="contact-link-icon"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+        <div class="contact-link-info"><div class="contact-link-label">GitHub</div><div class="contact-link-value">github.com/MUmar1999</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Muhammad Umar</p>
+  <p>Games Designer & Developer — London, UK</p>
+</footer>
+
+<!-- CV MODAL -->
+<div class="cv-overlay" id="cvOverlay" onclick="closeCV(event)">
+  <div class="cv-modal">
+
+    <div class="cv-modal-header">
+      <span class="cv-modal-title">Muhammad Umar — CV</span>
+      <button class="cv-close-btn" onclick="_closeCV()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="cv-modal-body">
+      <div class="cv-content">
+
+        <!-- CV HEADER -->
+        <div class="cv-header">
+          <div>
+            <h2 class="cv-name">Muhammad Umar</h2>
+            <p class="cv-role">Programmer &amp; QA Tester</p>
+          </div>
+          <div class="cv-contact">
+            <a href="tel:+447400525348">+44 7400 525348</a>
+            <a href="mailto:muhammadumer091@gmail.com">muhammadumer091@gmail.com</a>
+            <a href="https://github.com/MUmar1999" target="_blank">github.com/MUmar1999</a>
+          </div>
+        </div>
+
+        <div class="cv-body">
+
+          <!-- LEFT COLUMN -->
+          <div class="cv-left">
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">About Me</h3>
+              <p class="cv-para">Dedicated Game QA and Testing professional with hands-on experience in gameplay testing, bug hunting, performance testing, firmware testing, and gaming peripheral quality assurance.</p>
+              <p class="cv-para">Experienced in functional, sanity, regression, persistence, and economy testing, with a strong focus on identifying, documenting, and reproducing issues. Technical background in C#, C++, HTML, CSS, and JavaScript, alongside experience in game development and VR.</p>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">Education</h3>
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">BSc Computer Games Technologies</span>
+                  <span class="cv-entry-date">2021 – 2024</span>
+                </div>
+                <span class="cv-entry-sub">University of Portsmouth, England</span>
+              </div>
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">BTEC Information Technology &amp; Computing</span>
+                </div>
+                <span class="cv-entry-sub">Croydon College, England</span>
+              </div>
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">GCSE</span>
+                </div>
+                <span class="cv-entry-sub">Hurlingham and Chelsea School, England</span>
+              </div>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">Skills</h3>
+              <div class="cv-skill-group">
+                <span class="cv-skill-label">Programming</span>
+                <div class="cv-skill-tags"><span class="tag">C++</span><span class="tag">C#</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span></div>
+              </div>
+              <div class="cv-skill-group">
+                <span class="cv-skill-label">Game Development</span>
+                <div class="cv-skill-tags"><span class="tag">VR Programming</span><span class="tag">Gameplay Programming</span></div>
+              </div>
+              <div class="cv-skill-group">
+                <span class="cv-skill-label">Testing &amp; QA</span>
+                <div class="cv-skill-tags"><span class="tag">Functional</span><span class="tag">Sanity</span><span class="tag">Regression</span><span class="tag">Persistence</span><span class="tag">Economy</span><span class="tag">Performance</span><span class="tag">Smoke</span><span class="tag">Soak</span></div>
+              </div>
+              <div class="cv-skill-group">
+                <span class="cv-skill-label">Soft Skills</span>
+                <div class="cv-skill-tags"><span class="tag">Problem-Solving</span><span class="tag">Communication</span><span class="tag">Attention to Detail</span></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div class="cv-right">
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">Experience</h3>
+
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">FQA Tester</span>
+                  <span class="cv-entry-date">May – Sep 2026</span>
+                </div>
+                <span class="cv-entry-sub">Universally Speaking</span>
+                <ul class="cv-list">
+                  <li>Performed functional testing to identify bugs and gameplay issues, documenting findings with detailed reproduction steps.</li>
+                  <li>Collaborated with developers and designers to investigate and resolve reported issues.</li>
+                  <li>Tested UI, controls, animations, audio, and gameplay systems for consistency and reliability.</li>
+                  <li>Applied soak, performance, regression, smoke, and sanity testing day-to-day under agile methodology.</li>
+                </ul>
+              </div>
+
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">Technical Support / Firmware Tester</span>
+                  <span class="cv-entry-date">Aug 2023 – Present</span>
+                </div>
+                <span class="cv-entry-sub">DrunkDeer</span>
+                <ul class="cv-list">
+                  <li>Conducted comprehensive firmware testing — smoke, sanity, and functional — ensuring compliance with specifications.</li>
+                  <li>Liaised between customers and the development team, contributing to a 70% improvement in system stability.</li>
+                  <li>Collaborated with developers to troubleshoot and refine firmware through iterative feedback loops.</li>
+                  <li>Streamlined customer experience by efficiently addressing technical concerns.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="cv-section">
+              <h3 class="cv-section-title">Projects</h3>
+
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">Live Action Role Play Game</span>
+                </div>
+                <span class="cv-entry-sub">Universally Speaking</span>
+                <ul class="cv-list">
+                  <li>Performed systematic gameplay testing — functional, performance, persistence, and economy — across game systems.</li>
+                  <li>Investigated and documented bugs with clear reproduction steps to support efficient troubleshooting.</li>
+                  <li>Worked collaboratively with the dev team to reproduce issues, communicate findings, and verify fixes.</li>
+                </ul>
+              </div>
+
+              <div class="cv-entry">
+                <div class="cv-entry-header">
+                  <span class="cv-entry-title">Testing Gaming Peripheral</span>
+                </div>
+                <span class="cv-entry-sub">DrunkDeer</span>
+                <ul class="cv-list">
+                  <li>Conducted functional and sanity testing of keyboard firmware across multiple models before product launches.</li>
+                  <li>Documented firmware and hardware issues with clear, actionable feedback for the development team.</li>
+                  <li>Managed the company's Discord community and liaised between users and developers on technical issues.</li>
+                </ul>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
